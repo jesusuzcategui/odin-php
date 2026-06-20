@@ -37,6 +37,12 @@ Custom roles can be created inheriting from any base role, with per-module permi
 
 ---
 
+## Documentation
+
+- [Database Schema](docs/SCHEMA.md)
+
+---
+
 ## Architecture
 
 Modular monolith using `nwidart/laravel-modules`. Each ERP module is self-contained with its own routes, controllers, Livewire components, models, services, and migrations.
